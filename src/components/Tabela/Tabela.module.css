@@ -1,0 +1,18 @@
+table {
+    width: 400px;
+    margin-top: 80px;
+    border-collapse: collapse;
+    border: 1px solid var(--corFundo);
+    border-left: none;
+    border-right: none;
+    margin-bottom: 80px;
+}
+
+th, td {
+    color: var(--corCinza); 
+    padding: 12px; 
+    padding: 12px;
+    text-align: left;
+    border-top: 1px solid var(--corFundo);
+    font-size: 14px;
+}
